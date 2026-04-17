@@ -1,0 +1,77 @@
+{
+  "carotte": {
+    "mean_price": 2.562,
+    "std_price": 0.398,
+    "min_price": 1.4,
+    "max_price": 3.76,
+    "median_price": 2.51,
+    "data_points": 1825,
+    "cities": [
+      "Casablanca",
+      "Fes",
+      "Marrakech",
+      "Oujda",
+      "Rabat"
+    ]
+  },
+  "courgette": {
+    "mean_price": 3.295,
+    "std_price": 0.54,
+    "min_price": 2.06,
+    "max_price": 5.19,
+    "median_price": 3.23,
+    "data_points": 1825,
+    "cities": [
+      "Casablanca",
+      "Fes",
+      "Marrakech",
+      "Oujda",
+      "Rabat"
+    ]
+  },
+  "oignon": {
+    "mean_price": 3.084,
+    "std_price": 0.665,
+    "min_price": 1.61,
+    "max_price": 5.15,
+    "median_price": 3.01,
+    "data_points": 1825,
+    "cities": [
+      "Casablanca",
+      "Fes",
+      "Marrakech",
+      "Oujda",
+      "Rabat"
+    ]
+  },
+  "pomme_de_terre": {
+    "mean_price": 2.877,
+    "std_price": 0.458,
+    "min_price": 1.88,
+    "max_price": 4.32,
+    "median_price": 2.82,
+    "data_points": 1825,
+    "cities": [
+      "Casablanca",
+      "Fes",
+      "Marrakech",
+      "Oujda",
+      "Rabat"
+    ]
+  },
+  "tomate": {
+    "mean_price": 3.595,
+    "std_price": 0.666,
+    "min_price": 1.95,
+    "max_price": 5.75,
+    "median_price": 3.52,
+    "data_points": 1825,
+    "cities": [
+      "Casablanca",
+      "Fes",
+      "Marrakech",
+      "Oujda",
+      "Rabat"
+    ]
+  }
+}
